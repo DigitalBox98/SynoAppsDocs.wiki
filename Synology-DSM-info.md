@@ -17,3 +17,4 @@ Available at : http://cdn.sencha.com/ext/gpl/3.4.1.1/release-notes.html<br>
 Usage of ExtJS in DSM : https://github.com/SynoCommunity/spksrc/tree/master/spk/debian-chroot/src <br>
 Usage of ExtJS + API in DSM : https://github.com/Rutorai/syno-library/wiki <br>
 Application written in ExtJS + NodeJS : https://github.com/filebot/filebot-node <br>
+SynoAppsDocs source spk : https://github.com/DigitalBox98/spksrc/tree/synoappsdocs/spk/synoappsdocs <br>
