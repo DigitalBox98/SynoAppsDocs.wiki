@@ -3,9 +3,7 @@
 The original/commented files are inside the docs/synoappsdocs-source.tar.gz file.
 JSduck is required to generate the documentation
 
-Install jsduck 2.7.6:
-
-    follow the guide on https://gist.github.com/defaye/47aa2ca29b17e8ec6315c0bc3118abcf
+Install jsduck 2.7.6: follow the guide on https://gist.github.com/defaye/47aa2ca29b17e8ec6315c0bc3118abcf
     sudo $HOME/.rbenv/versions/2.7.6/bin/gem install jsduck
 
 Check install :
